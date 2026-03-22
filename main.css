@@ -1,0 +1,76 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+
+
+.hop {
+    padding: 100px;
+
+    position: relative
+}
+
+.lo {
+    position: absolute;
+    top: 80px;
+    right: 1120px;
+    width: 104px;
+    height: 104px;
+    background: red;
+    color: white;
+    border-radius: 50px;
+    font-family: "Saira", sans-serif;
+    font-size: 48px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.il {
+    padding: 100px;
+    position: relative;
+}
+
+.ji {
+    position: absolute;
+    top: 115px;
+    right: 1125px;
+    width: 141px;
+    height: 72px;
+    background: red;
+    color: white;
+    border-radius: 50px;
+    font-family: "Saira", sans-serif;
+    font-size: 48px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mu {
+    padding: 100px;
+    position: relative;
+}
+
+.nu {
+    position: absolute;
+    top: 90px;
+    right: 1120px;
+    width: 104px;
+    height: 104px;
+    background: red;
+    color: white;
+    border-radius: 50px;
+    font-family: "Saira", sans-serif;
+    font-size: 48px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
